@@ -1,39 +1,14 @@
-# Python Projects
+# 🐍 Python Projects
 
-Welcome to my Python Projects repository!
+Applications and tools built in Python: a SQL-backed web app, a reservation system with data structures, encryption/packing utility, socket chat and a file organiser.
 
-This repository contains the projects, mini projects, automation scripts, and practical programs I have developed using Python.
+| Project | What it is | Tools & techniques |
+|---|---|---|
+| [library-management-system](library-management-system) | Books, members, issue/return, reports, dashboard | Python, MySQL, Streamlit, pandas, stored procedures, transactions |
+| [SwiftTravel-Bus-Reservation-System](SwiftTravel-Bus-Reservation-System) | Console booking app with FIFO waiting list | Python, CSV persistence, queues, input validation |
+| [Quick-Pack](Quick-Pack) | Folder packer/unpacker with AES-256 and compression | PyCryptodome, PBKDF2, SHA-256, zlib, struct, pathlib |
+| [Smart-Chat](Smart-Chat) | Terminal client–server chat | `socket`, `threading` |
+| [File-Organizer](File-Organizer) | Sorts files into folders by extension (optional cleanup mode) | `os`, `shutil`, CLI arguments |
 
-## 📂 Repository Structure
-
-### Basic Python
-Projects based on Python fundamentals, including variables, loops, functions, and data structures.
-
-### Intermediate Python
-Projects using intermediate Python concepts and programming techniques.
-
-### Automation Projects
-Scripts and projects developed to automate simple tasks.
-
-### Mini Projects
-Small practical applications developed using Python.
-
-## 🎯 Purpose
-
-- Improve my Python programming skills.
-- Apply Python concepts in practical projects.
-- Learn automation and build useful applications.
-- Improve logical thinking and problem-solving skills.
-
-## 🛠️ Technologies Used
-
-- Python
-- Python Libraries and Modules
-
-## 📌 Projects
-
-I will keep adding new projects as I learn and practise more.
-
----
-
-**This repository is part of my programming and learning journey.**
+## Skills Shown
+Database design · CRUD and transactions · UI with Streamlit · file I/O · binary formats · encryption · networking and threads · CLI design · validation and error handling
